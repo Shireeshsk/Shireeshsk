@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Shireesh 👋
 
-<!--
-**Shireeshsk/Shireeshsk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate interested in:
+- Scalable Backend Systems
+- Machine Learning & GenAI
+- Data Structures & Algorithms
+- Distributed Systems
 
-Here are some ideas to get you started:
+## Tech Stack
+- Languages: Java, Python, C++
+- Backend: Spring Boot, Node.js
+- Databases: PostgreSQL, MySQL, MongoDB
+- Cloud: AWS
+- Tools: Git, Docker, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Building backend projects using Spring Boot
+- Solving DSA problems
+- Learning system design and distributed systems
+- Exploring GenAI applications
+
+## Featured Projects
+- Project 1
+- Project 2
+- Project 3
+
+## Coding Profiles
+- LeetCode:
+- Codeforces:
+- LinkedIn:
